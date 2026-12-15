@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+photos/
+work/
+*.stl
+*.ply
+*.quality.json
